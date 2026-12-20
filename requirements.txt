@@ -1,0 +1,8 @@
+streamlit>=1.40
+pandas>=2.2
+python-dotenv>=1.0
+groq>=0.11
+hindsight-client>=0.4
+# BAND Python SDK + LangGraph adapter + Groq-compatible LangChain model
+band-sdk[langgraph]>=8.1.0
+langchain-groq>=0.3

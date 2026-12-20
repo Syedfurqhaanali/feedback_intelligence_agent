@@ -1,0 +1,9 @@
+customer,source,date,feedback
+customer-001,App review,2026-11-02,"The app crashes whenever I try to upload a profile photo."
+customer-002,Website,2026-11-04,"Checkout is confusing and I could not find where to apply my discount code."
+customer-003,Support ticket,2026-11-08,"Customer support resolved my issue quickly. Thank you."
+customer-004,Survey,2026-11-12,"The subscription price is too high compared with similar products."
+customer-005,App review,2026-11-15,"The latest update made the app much faster."
+customer-006,Email,2026-11-18,"My order arrived three days late and tracking did not update."
+customer-007,Website,2026-11-22,"It takes too many steps to reset my password."
+customer-008,Survey,2026-11-25,"I like the product quality, but delivery updates should be more accurate."

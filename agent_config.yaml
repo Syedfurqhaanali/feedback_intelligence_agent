@@ -1,0 +1,11 @@
+# Copy this file to agent_config.yaml and replace all placeholders.
+# Create each remote agent at https://app.band.ai/agents and copy its ID + API key.
+analyst:
+  agent_id: 9772f7fe-f4b8-4b32-a63f-f822f46e2863
+  api_key: band_a_1797611722_udPkGy-fbpvnF6xH3PPV5mW_d4semiLZ
+researcher:
+  agent_id: 25c3bc72-a971-4567-a273-bdb646b02800
+  api_key: band_a_1797611693_8reXS0h8WVxEC3YgEXr-53RT6uQzCCuu
+advisor:
+  agent_id: 17f4733c-784e-4a0c-82fe-cea69b373faf
+  api_key: band_a_1797611661_Qv9bdt2EeaE5qW3fB10H4QdZ1t--Ggpm
